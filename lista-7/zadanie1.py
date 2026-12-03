@@ -49,5 +49,4 @@ bok = 1
 print(obraz)
 rysuj_obraz(obraz, bok)
 update()
-print("Rysowanie zakończone.")
-input("Naciśnij Enter, aby zakończyć...")
+input("")
